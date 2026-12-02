@@ -4,8 +4,8 @@
     "description": "An Integration to receive events from Tiltify campaigns",
     "version": "3.1.0",
     "downloadUrl": "https://github.com/Alastor-git/firebot-tiltify/releases/download/3.1.0/firebot-tiltify.js",
-    "sha256": "",
-    "releaseDate": "",
+    "sha256": "586f9a912baeb45d39e91e59887aba46ced4af6e997776048b8b0d20bb762bd2",
+    "releaseDate": "2026-12-02T17:03:36Z",
     "type": "single-file",
     "icon": {
         "type": "custom",
