@@ -1,0 +1,34 @@
+{
+    "name": "Firebot Unit Converter",
+    "author": "alastor_",
+    "description": "A Firebot plugin to do math and conversions with units",
+    "version": "1.4.0",
+    "downloadUrl": "https://github.com/Alastor-git/firebot-unit-converter/releases/download/1.4.0/firebot-unit-converter.js",
+    "sha256": "",
+    "releaseDate": "",
+    "type": "single-file",
+    "icon": {
+        "type": "font-awesome",
+        "name": "fa-calculator",
+        "color": "#a106de"
+    },
+    "category": "tools-utilities",
+    "features": [
+        "variables"
+    ],
+    "tags": [
+        "math",
+        "unit",
+        "units",
+        "conversion",
+        "convert",
+        "chat",
+        "temperature"
+    ],
+    "repo": "https://github.com/Alastor-git/firebot-unit-converter",
+    "support": "https://github.com/Alastor-git/firebot-unit-converter/issues",
+    "minimumFirebotVersion": {
+        "major": 5,
+        "minor": 67
+    }
+}
