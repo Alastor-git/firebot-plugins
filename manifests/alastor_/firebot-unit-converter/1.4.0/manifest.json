@@ -4,8 +4,8 @@
     "description": "A Firebot plugin to do math and conversions with units",
     "version": "1.4.0",
     "downloadUrl": "https://github.com/Alastor-git/firebot-unit-converter/releases/download/1.4.0/firebot-unit-converter.js",
-    "sha256": "",
-    "releaseDate": "",
+    "sha256": "081c267b8738563dc96a37f72bb721741881ca65500685d925a0b5dd4507d714",
+    "releaseDate": "2026-12-02T17:15:01Z",
     "type": "single-file",
     "icon": {
         "type": "font-awesome",
