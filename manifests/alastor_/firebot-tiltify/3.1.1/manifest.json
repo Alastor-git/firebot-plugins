@@ -1,6 +1,6 @@
 {
     "name": "Tiltify Integration",
-    "author": "Alastor_",
+    "author": "alastor_",
     "description": "An Integration to receive events from Tiltify campaigns",
     "version": "3.1.1",
     "downloadUrl": "https://github.com/Alastor-git/firebot-tiltify/releases/download/3.1.1/firebot-tiltify.js",
